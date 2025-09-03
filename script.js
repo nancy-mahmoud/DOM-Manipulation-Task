@@ -61,6 +61,8 @@ boxParagraph.forEach(paragraph => {
     paragraph.style.fontWeight = 'bold';
 })
 
+list.style.margin = '2em'
+
 let listItems = document.querySelectorAll('.listItem');
 listItems.forEach(item => {
     item.style.fontSize = '1.25rem';
